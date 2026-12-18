@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Partes Player</string>
+    <style name="Theme.PartesPlayer" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0E0E13</item>
+        <item name="android:statusBarColor">#0E0E13</item>
+        <item name="android:navigationBarColor">#0E0E13</item>
+        <item name="colorAccent">#B388FF</item>
+        <item name="colorPrimary">#1A1A22</item>
+    </style>
+</resources>
